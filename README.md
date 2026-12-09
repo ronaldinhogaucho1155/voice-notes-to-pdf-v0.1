@@ -1,2 +1,2 @@
 # voice-notes-to-pdf-v0.1
-Aplicación web interactiva desarrollada en **Python** para el consumo de APIs REST comerciales, procesamiento de datos financieros y visualización dinámica de indicadores clave de rendimiento (KPIs).
+Herramienta de automatización empresarial que procesa grabaciones de audio o notas de voz (`.mp3`, `.wav`, `.ogg`, `.m4a`), extrae los puntos clave, decisiones y responsables, y genera una minuta ejecutiva descargable en formato PDF.
